@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/Evaluris-Solutions/.github/blob/main/SECURITY.md
+    about: Do not open a public issue. Email security@evaluris.ae as described in SECURITY.md.
+  - name: General and business enquiries
+    url: https://evaluris.com/contact
+    about: For questions about Evaluris services or Evaluris Arena.
